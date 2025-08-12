@@ -1,0 +1,10 @@
+Nombre de una ciudad
+Nombre de un animal
+Nombre de una fruta
+Color
+Profesión
+País
+Comida
+Deporte
+Marca de auto
+Nombre propios
